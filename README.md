@@ -2,7 +2,7 @@
 
 Здесь всё, что нужно установить перед курсом по автотестам на Java, и стартовый проект,
 который проверяет, что всё работает. Ссылки ведут на сервер компании и открываются
-без VPN и без регистрации.
+без VPN.
 
 **Коротко:**
 
@@ -12,7 +12,6 @@
 
 ## 1. Установите программы
 
-Ставьте в этом порядке.
 
 | Программа | Windows | macOS, Apple Silicon (M1 и новее) | macOS, Intel | Linux |
 |---|---|---|---|---|
@@ -20,10 +19,9 @@
 | Git | [скачать .exe](https://nexus-labs.globus-ltd.com/repository/qa-tools/git/latest/windows-x64.exe) | в терминале: `xcode-select --install` | в терминале: `xcode-select --install` | `sudo apt install git` |
 | IntelliJ IDEA | [скачать .exe](https://nexus-labs.globus-ltd.com/repository/qa-tools/idea/latest/windows-x64.exe) | [скачать .dmg](https://nexus-labs.globus-ltd.com/repository/qa-tools/idea/latest/macos-arm64.dmg) | [скачать .dmg](https://nexus-labs.globus-ltd.com/repository/qa-tools/idea/latest/macos-x64.dmg) | [скачать .tar.gz](https://nexus-labs.globus-ltd.com/repository/qa-tools/idea/latest/linux-x64.tar.gz) |
 | Postman | [скачать .exe](https://nexus-labs.globus-ltd.com/repository/qa-tools/postman/latest/windows-x64.exe) | [скачать .zip](https://nexus-labs.globus-ltd.com/repository/qa-tools/postman/latest/macos-arm64.zip) | [скачать .zip](https://nexus-labs.globus-ltd.com/repository/qa-tools/postman/latest/macos-x64.zip) | [скачать .tar.gz](https://nexus-labs.globus-ltd.com/repository/qa-tools/postman/latest/linux-x64.tar.gz) |
-| Google Chrome | [google.com/chrome](https://www.google.com/chrome/) | [google.com/chrome](https://www.google.com/chrome/) | [google.com/chrome](https://www.google.com/chrome/) | [google.com/chrome](https://www.google.com/chrome/) |
 
-Какой у вас Mac: меню Apple → «Об этом Mac». Если в строке «Чип» написано Apple M…, это Apple Silicon;
-если есть строка «Процессор» с Intel, это Intel.
+| Google Chrome | [google.com/chrome](https://www.google.com/chrome/) 
+
 
 Подсказки по установке:
 
@@ -34,14 +32,8 @@
 - **Postman.** На macOS распакуйте архив и перенесите Postman.app в папку «Программы».
 - **Google Chrome** нужен для UI-тестов. Драйвер для него Selenium скачает сам.
 
-Контрольные суммы: рядом с каждым файлом лежит файл с тем же адресом и `.sha256` на конце
-(например, `.../jdk/latest/windows-x64.msi.sha256`). Проверить скачанный файл:
 
-- Windows (PowerShell): `Get-FileHash .\имя-файла -Algorithm SHA256`
-- macOS: `shasum -a 256 имя-файла`
-- Linux: `sha256sum имя-файла`
-
-## 2. Что устанавливать не нужно
+## 2. Библиотеки
 
 Это библиотеки и плагины. Maven скачает их сам при первом запуске проекта, тоже с сервера компании.
 
